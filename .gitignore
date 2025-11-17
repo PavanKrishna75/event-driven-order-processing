@@ -1,22 +1,22 @@
-# Python
+#Python
 __pycache__/
 *.pyc
 *.pyo
 
-# Environments
+#Environments
 .venv/
 env/
 venv/
 
-# Databases
+#Databases
 *.db
 
-# OS files
+#OS files
 .DS_Store
 
 # IDE
 .vscode/
 .idea/
 
-# RabbitMQ artifacts (if any)
+# RabbitMQ
 *.log
